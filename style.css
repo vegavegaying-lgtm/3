@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #1a1025;
+  color: white;
+  display: flex;
+  justify-content: center;
+}
+
+
+.hearts {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: -1;
+}
+  
+p {
+  word-break: break-all;
+  overflow-wrap: anywhere;
+}
